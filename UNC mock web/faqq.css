@@ -1,0 +1,43 @@
+/* FAQ-specific styles */
+.faq-container {
+   margin-top: 2rem;
+   text-align: left;
+}
+
+.faq-item {
+   background-color: rgba(255, 255, 255, 0.1);
+   border: 1px solid gold;
+   border-radius: 8px;
+   margin-bottom: 1rem;
+}
+
+/* Remove default marker/arrow */
+.faq-item summary::marker,
+.faq-item summary::-webkit-details-marker {
+   display: none;
+   content: "";
+}
+
+.faq-question {
+   background-color: rgba(0, 0, 0, 0.5);
+   color: gold;
+   font-family: 'Orbitron', sans-serif;
+   font-size: 1.1rem;
+   font-weight: bold;
+   width: 100%;
+   padding: 1rem 1.5rem;
+   display: block;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+   list-style: none; /* In some browsers, this helps with default styling */
+}
+
+.faq-question:hover {
+   background-color: rgba(255, 215, 0, 0.2);
+}
+
+.faq-answer {
+   color: #fff;
+   padding: 0 1.5rem 1rem;
+   margin: 0;
+}
